@@ -1,0 +1,55 @@
+
+.header {
+    background: greenyellow;
+    border-bottom: 0.2rem solid #323131;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.header h3{
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+
+.body {
+    display: flex;
+    justify-content: space-around;
+    background: rgba(197, 212, 224, 0.8);
+    padding: 10px;
+
+}
+
+.sidebar{
+    border: 0.2rem solid black;
+    max-height:20vh;
+    flex-basis: 15vw;
+    display:flex;
+    padding:10px;
+    align-items:center;
+    background: aliceblue;
+}
+.content{
+    padding:10px;
+    border: 0.2rem solid black;
+    background: aliceblue;
+    height:80vh;
+    width:60vw;
+}
+
+.user-avatar{
+    border-radius:50%;
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+}
+
+.user-avatar.small{
+    width: 100%;
+    max-width: 50px;
+    height: auto;
+}
+.stats {
+    margin-top: 20px;
+}
